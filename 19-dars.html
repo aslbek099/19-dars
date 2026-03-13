@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form action="1228.html" method="get">
+        loginingiz <input name="login" type="text"> <br>
+        parolingiz <input name="parol" type="text" id="pr" oninput="bajar()"><br>
+        parol tasdiqlansin <input name="tasdiq" type="text" id="ts" oninput="bajar()"><br>
+        <button type="submit">ok</button>
+        <script>
+            function bajar() {
+                let pro = document.getElementById('pr').value
+                let tas = document.getElementById('ts').value
+                if (pro == tas) {
+                    document.getElementById('pr').style.border = "5px solid green";
+                    document.getElementById('ts').style.border = "5px solid green";
+
+                }
+                else {
+                    document.getElementById('pr').style.border = "5px solid red";
+                    document.getElementById('ts').style.border = "5px solid red";
+                }
+            }
+
+
+        </script>
+    </form>
+
+</body>
+
+</html>
